@@ -13,22 +13,3 @@
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=zyreejago&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
-<div align="center">
-
-<img src="./snake.svg" alt="Ular hijau memakan kotak contribution graph" width="100%" />
-
-</div>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:39d353,50:009B39,100:0e4429&height=110&section=footer" alt="Footer" />
-
-</div>
----
-[![](https://visitcount.itsvg.in/api?id=zyreejago&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
